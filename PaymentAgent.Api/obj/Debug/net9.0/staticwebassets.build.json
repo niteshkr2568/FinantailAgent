@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "9yqojSRUjuak2G228Nk6oLJCryCqYJLUpZEcOiGwKkM=",
+  "Source": "PaymentAgent.Api",
+  "BasePath": "_content/PaymentAgent.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
